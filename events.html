@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | Bay Area Nritya Gurukul</title>
+  <meta name="description" content="View performances and events by Bay Area Nritya Gurukul students including Nritya Hriday, Maithry Competition, and more.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo">
+        <img src="images/logo.png" alt="Bay Area Nritya Gurukul" style="height: 50px; width: auto;">
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="instructor.html" class="nav__link">Instructor</a></li>
+        <li><a href="events.html" class="nav__link nav__link--active">Events</a></li>
+        <li><a href="achievements.html" class="nav__link">Achievements</a></li>
+        <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Events & Performances</h1>
+      <p>Celebrating our students' journey through dance</p>
+    </div>
+  </section>
+
+  <!-- 2024 Events -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">2024</span>
+        <h2>Nritya Hriday 2024</h2>
+        <p>Our students delivered beautiful performances at Nritya Hriday 2024</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery__item" onclick="openLightbox('images/event-nritya-hriday.jpeg')">
+          <img src="images/event-nritya-hriday.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-1.jpeg')">
+          <img src="images/nritya-hriday-1.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-2.jpeg')">
+          <img src="images/nritya-hriday-2.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-3.jpeg')">
+          <img src="images/nritya-hriday-3.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-4.jpeg')">
+          <img src="images/nritya-hriday-4.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-5.jpeg')">
+          <img src="images/nritya-hriday-5.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-6.jpeg')">
+          <img src="images/nritya-hriday-6.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-7.jpeg')">
+          <img src="images/nritya-hriday-7.jpeg" alt="Nritya Hriday 2024">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/nritya-hriday-8.jpeg')">
+          <img src="images/nritya-hriday-8.jpeg" alt="Nritya Hriday 2024">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2023 Events -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">2023</span>
+        <h2>Maithry Competition</h2>
+        <p>March 4-5, 2023</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery__item" onclick="openLightbox('images/maithry-1.jpeg')">
+          <img src="images/maithry-1.jpeg" alt="Maithry Competition 2023">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/maithry-2.jpeg')">
+          <img src="images/maithry-2.jpeg" alt="Maithry Competition 2023">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/maithry-3.jpeg')">
+          <img src="images/maithry-3.jpeg" alt="Maithry Competition 2023">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- More 2023 Events -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">2023</span>
+        <h2>More Events</h2>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__date">
+          <span class="day">21</span>
+          <span class="month">Mar</span>
+        </div>
+        <div class="event-card__content">
+          <h3 class="event-card__title">Vasantha Navarathri Natya Archana</h3>
+          <p class="event-card__desc">
+            Performance at Historic Hoover Theater at Sri Kamakshi Community Centre and Remalaya's Vasantha Navarathri Natya Archana.
+          </p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__date">
+          <span class="day">26</span>
+          <span class="month">Mar</span>
+        </div>
+        <div class="event-card__content">
+          <h3 class="event-card__title">Vasantha Navarathri Natya Seva</h3>
+          <p class="event-card__desc">
+            Performed Natya Seva at the SKCC temple.
+          </p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__date">
+          <span class="day">Aug</span>
+          <span class="month">2023</span>
+        </div>
+        <div class="event-card__content">
+          <h3 class="event-card__title">FOG India Day</h3>
+          <p class="event-card__desc">
+            Our students performed at the FOG India Day parade and fair, winning awards in multiple categories.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery from Home page -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Gallery</span>
+        <h2>More Moments</h2>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery__item" onclick="openLightbox('images/gallery-1.jpeg')">
+          <img src="images/gallery-1.jpeg" alt="Dance performance">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/gallery-2.jpeg')">
+          <img src="images/gallery-2.jpeg" alt="Dance performance">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/gallery-3.jpeg')">
+          <img src="images/gallery-3.jpeg" alt="Dance performance">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/gallery-4.jpeg')">
+          <img src="images/gallery-4.jpeg" alt="Dance performance">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/gallery-5.jpeg')">
+          <img src="images/gallery-5.jpeg" alt="Dance performance">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/gallery-6.jpeg')">
+          <img src="images/gallery-6.jpeg" alt="Dance performance">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container text-center">
+      <h2>Join Us at Our Next Event</h2>
+      <p style="max-width: 600px; margin: 20px auto 32px; color: var(--gray);">
+        Contact us to learn about upcoming performances and how your child can participate.
+      </p>
+      <a href="contact.html" class="btn btn--primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox__close">&times;</span>
+    <img id="lightbox-img" src="" alt="Enlarged photo">
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <h3>Bay Area Nritya Gurukul</h3>
+          <p>Preserving and sharing the beautiful art of Bharatanatyam in the San Francisco Bay Area.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="instructor.html">Instructor</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:4086344250">(408) 634-4250</a></li>
+            <li><a href="mailto:meghashetty@gmail.com">meghashetty@gmail.com</a></li>
+            <li><a href="contact.html">Registration Form</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Bay Area Nritya Gurukul. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
+
+    // Lightbox functions
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Close on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>

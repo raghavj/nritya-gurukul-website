@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achievements | Bay Area Nritya Gurukul</title>
+  <meta name="description" content="Celebrating the achievements of Bay Area Nritya Gurukul students at FOG India Day, Maithry Competition, and other events.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo">
+        <img src="images/logo.png" alt="Bay Area Nritya Gurukul" style="height: 50px; width: auto;">
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="instructor.html" class="nav__link">Instructor</a></li>
+        <li><a href="events.html" class="nav__link">Events</a></li>
+        <li><a href="achievements.html" class="nav__link nav__link--active">Achievements</a></li>
+        <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Achievements</h1>
+      <p>Celebrating the accomplishments of our talented students</p>
+    </div>
+  </section>
+
+  <!-- FOG India Day - Senior Group -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">FOG India Day</span>
+        <h2>Senior Classical Group</h2>
+        <p>2nd Place at India Day Parade & Fair</p>
+      </div>
+
+      <div class="gallery__item" style="max-width: 700px; margin: 0 auto 32px; aspect-ratio: auto;" onclick="openLightbox('images/fog-senior.jpeg')">
+        <img src="images/fog-senior.jpeg" alt="Senior Classical Group - 2nd Place" style="width: 100%; border-radius: 16px;">
+      </div>
+
+      <div class="card text-center">
+        <span class="achievement-card__year">2nd Place</span>
+        <h3 style="margin: 16px 0;">Senior Classical Group Category</h3>
+        <p style="color: var(--gray);">
+          <strong>Disha Vinod, Diya Vinod, Meghana Thirumala, Pranidhi Vuppalapu,
+          Siri S Renu, Shreya Sreeram, and Trisha Koti</strong> won second place
+          in the Senior Classical Group Category at the India Day parade and Fair organized by FOG.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOG India Day - Junior Group -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">FOG India Day</span>
+        <h2>Sub Junior Classical</h2>
+        <p>1st Place at India Day Parade & Fair</p>
+      </div>
+
+      <div class="gallery__item" style="max-width: 600px; margin: 0 auto 32px; aspect-ratio: auto;" onclick="openLightbox('images/fog-junior.jpeg')">
+        <img src="images/fog-junior.jpeg" alt="Sub Junior Classical Group - 1st Place" style="width: 100%; border-radius: 16px;">
+      </div>
+
+      <div class="card text-center">
+        <span class="achievement-card__year" style="background: var(--primary); color: white;">1st Place</span>
+        <h3 style="margin: 16px 0;">Sub Junior Classical Category</h3>
+        <p style="color: var(--gray);">
+          <strong>Aishani Chatterjee, Akshara Kamalesh, Ananya Raghavan, Oishani Dutta,
+          Reva Basak, and Sihi S. Renu</strong> won first place in the Sub Junior Classical
+          category at the India Day Parade and Fair organized by FOG.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Maithry Competition Achievements -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Maithry</span>
+        <h2>Maithry Competition</h2>
+        <p>Outstanding performances by our students</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery__item" onclick="openLightbox('images/maithry-little.jpeg')">
+          <img src="images/maithry-little.jpeg" alt="Maithry Competition">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/maithry-big.jpeg')">
+          <img src="images/maithry-big.jpeg" alt="Maithry Competition">
+        </div>
+        <div class="gallery__item" onclick="openLightbox('images/maithry-group.jpeg')">
+          <img src="images/maithry-group.jpeg" alt="Maithry Competition">
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 32px;">
+        <h3 class="card__title text-center">Outstanding Performances at Maithry</h3>
+        <p class="card__text text-center">
+          Students <strong>Anaira, Anya, Diya 1, Nimisha, Poorvi, Riddhi, Suhani, Alekhya,
+          Diya 2, Karunya, Eesha, Nitya 1, Mayukha, Shruthika, Riya, Aarna, Aashvee,
+          Anoushka, Brinda, Nitya 2, Niharika, Mridula, Sanika, and Srihita</strong>
+          had wonderful performances at Maithry!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--alt">
+    <div class="container text-center">
+      <h2>Be Part of Our Success Story</h2>
+      <p style="max-width: 600px; margin: 20px auto 32px; color: var(--gray);">
+        Join Bay Area Nritya Gurukul and start creating your own dance achievements.
+      </p>
+      <a href="contact.html" class="btn btn--primary">Start Your Journey</a>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox__close">&times;</span>
+    <img id="lightbox-img" src="" alt="Enlarged photo">
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <h3>Bay Area Nritya Gurukul</h3>
+          <p>Preserving and sharing the beautiful art of Bharatanatyam in the San Francisco Bay Area.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="instructor.html">Instructor</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:4086344250">(408) 634-4250</a></li>
+            <li><a href="mailto:meghashetty@gmail.com">meghashetty@gmail.com</a></li>
+            <li><a href="contact.html">Registration Form</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Bay Area Nritya Gurukul. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
+
+    // Lightbox functions
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Close on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
